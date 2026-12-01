@@ -1,0 +1,327 @@
+{
+  "modelName": "New Model",
+  "collections": [
+    {
+      "collectionName": "webhook_events",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id ",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {},
+          "GUID": "591458bc-1be8-4c8f-8ff0-623d8097470a"
+        },
+        {
+          "name": "id_repository",
+          "type": "numeric",
+          "isActivated": true,
+          "GUID": "e3c67102-4a6b-4ea4-94b5-638399f68eb7",
+          "hackoladeMeta": {},
+          "error": {},
+          "default": ""
+        },
+        {
+          "name": "plataforma",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "01119d98-2626-4a29-8320-77c31b94728d",
+          "error": {}
+        },
+        {
+          "name": "repositorio",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "properties": [],
+          "additionalProperties": false,
+          "error": {},
+          "GUID": "25845f0a-b13d-49b9-9c06-d880b68cbdf3"
+        },
+        {
+          "name": "tipo_evento",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "4cc9e803-c6f8-439f-9d4f-3e66c8eb231e",
+          "error": {}
+        },
+        {
+          "name": "fecha_recepcion",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "error": {},
+          "GUID": "a142d038-496e-415e-a5fa-4eec69699511"
+        },
+        {
+          "name": "payload",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "properties": [],
+          "additionalProperties": false,
+          "error": {},
+          "GUID": "6cf41d5f-0542-4be5-bb18-b4c80bfb04ea"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "7e5ffb56-1d2c-461e-be65-2afd55736000"
+      },
+      "isActivated": true,
+      "additionalProperties": false,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "8a6439b3-6954-4bd8-b05e-1e0691308e67",
+      "bucketId": "bc5be73c-9fce-49bd-810a-95d609ab1e75",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
+    },
+    {
+      "collectionName": "issue_activity_logs",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id ",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {},
+          "GUID": "39aecee2-e9e0-475b-a814-ec192c80f77d"
+        },
+        {
+          "name": "id_issue",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "error": {},
+          "GUID": "138ba495-6cd3-4050-aeac-70e1c8d6804a"
+        },
+        {
+          "name": "id_project",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "error": {},
+          "GUID": "4ed782f3-642a-4836-aade-da01c4598ce2"
+        },
+        {
+          "name": "titulo",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "16e4216c-2880-4947-90dd-f8b6ac7a765c",
+          "error": {}
+        },
+        {
+          "name": "total_actividades",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "error": {},
+          "GUID": "045e4b98-2337-4ff6-82a1-ec680b6e339f"
+        },
+        {
+          "name": "ultima_actividad",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "error": {},
+          "GUID": "1c631a0b-e15a-4872-830f-68cc99ae24df"
+        },
+        {
+          "name": "actividad_reciente",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "8b244635-3940-476b-8e1b-e00cb036d59e",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "error": {},
+          "GUID": "1ba90fe6-1416-4814-8834-40aaf5b68cfb"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "09450f3b-a70f-49ea-be4e-c77e81f8a0eb"
+      },
+      "isActivated": true,
+      "additionalProperties": false,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "224b51d0-3426-47ca-a938-2d18d898f9f9",
+      "bucketId": "bc5be73c-9fce-49bd-810a-95d609ab1e75",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
+    }
+  ],
+  "buckets": [
+    {
+      "name": "Pulso",
+      "type": "bucket",
+      "collectionIds": [
+        "8a6439b3-6954-4bd8-b05e-1e0691308e67",
+        "224b51d0-3426-47ca-a938-2d18d898f9f9"
+      ],
+      "backgroundColor": {
+        "r": 129,
+        "g": 212,
+        "b": 250,
+        "a": 1
+      },
+      "show": true,
+      "isActivated": true,
+      "GUID": "bc5be73c-9fce-49bd-810a-95d609ab1e75",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
+    }
+  ],
+  "views": [],
+  "relationships": [],
+  "users": [],
+  "diagramViews": [],
+  "idToNameHashTable": {
+    "bc5be73c-9fce-49bd-810a-95d609ab1e75": "Pulso",
+    "8a6439b3-6954-4bd8-b05e-1e0691308e67": "webhook_events",
+    "591458bc-1be8-4c8f-8ff0-623d8097470a": "_id ",
+    "e3c67102-4a6b-4ea4-94b5-638399f68eb7": "id_repository",
+    "01119d98-2626-4a29-8320-77c31b94728d": "plataforma",
+    "25845f0a-b13d-49b9-9c06-d880b68cbdf3": "repositorio",
+    "4cc9e803-c6f8-439f-9d4f-3e66c8eb231e": "tipo_evento",
+    "a142d038-496e-415e-a5fa-4eec69699511": "fecha_recepcion",
+    "6cf41d5f-0542-4be5-bb18-b4c80bfb04ea": "payload",
+    "224b51d0-3426-47ca-a938-2d18d898f9f9": "issue_activity_logs",
+    "39aecee2-e9e0-475b-a814-ec192c80f77d": "_id ",
+    "138ba495-6cd3-4050-aeac-70e1c8d6804a": "id_issue",
+    "4ed782f3-642a-4836-aade-da01c4598ce2": "id_project",
+    "16e4216c-2880-4947-90dd-f8b6ac7a765c": "titulo",
+    "045e4b98-2337-4ff6-82a1-ec680b6e339f": "total_actividades",
+    "1c631a0b-e15a-4872-830f-68cc99ae24df": "ultima_actividad",
+    "1ba90fe6-1416-4814-8834-40aaf5b68cfb": "actividad_reciente"
+  },
+  "definitions": {
+    "type": "definitions",
+    "properties": [],
+    "GUID": "c362f9a2-ce37-4b59-9a27-f269a451bd52"
+  },
+  "polyglotDefinitions": {
+    "type": "polyglotDefinitions",
+    "properties": [],
+    "GUID": "320c80cc-b8c9-4760-98b9-e4300c8d5f49"
+  },
+  "externalDefinitions": {
+    "type": "externalDefinitions",
+    "properties": [],
+    "GUID": "89db9ff9-3fb8-46d4-a21d-29b668b86c93"
+  },
+  "sources": [],
+  "decorativeSymbols": [],
+  "businessGlossaries": [],
+  "businessGlossaryTerms": [],
+  "dbVersion": "v8.x",
+  "dbVendor": "MongoDB",
+  "appTarget": "MONGODB",
+  "creationTS": "2026-12-01T13:14:08.720Z",
+  "GUID": "35f8df16-abe2-4279-a0cb-f37c35feae54",
+  "isLineageEnabled": false,
+  "lastModifTS": "2026-12-01T13:47:46.676Z",
+  "persistenceSchemaVersion": "9",
+  "isCreatedByPlugin": true,
+  "pluginInformation": {
+    "pluginEngineVersion": "1.0.0"
+  },
+  "applicationInformation": {
+    "version": "9.0.1"
+  },
+  "settings": {
+    "centralPane": {
+      "dbLevel": {
+        "erd": [
+          {
+            "GUID": "8a6439b3-6954-4bd8-b05e-1e0691308e67",
+            "x": 626,
+            "y": 828,
+            "width": 234,
+            "height": 158,
+            "color": {}
+          },
+          {
+            "GUID": "224b51d0-3426-47ca-a938-2d18d898f9f9",
+            "x": 346,
+            "y": 830,
+            "width": 241,
+            "height": 176,
+            "color": {}
+          }
+        ],
+        "erdDefinitions": {
+          "erd": [],
+          "rootPath": [],
+          "entities": [],
+          "decorativeSymbols": []
+        },
+        "buckets": [
+          {
+            "x": 282,
+            "y": 764,
+            "GUID": "bc5be73c-9fce-49bd-810a-95d609ab1e75"
+          }
+        ],
+        "collapsedNodes": [],
+        "activeRelationship": "",
+        "activeRelationshipFields": {
+          "childField": [],
+          "parentField": []
+        },
+        "selectedCollections": [],
+        "displayColorPicker": false,
+        "graphView": {
+          "erd": [],
+          "buckets": [],
+          "decorativeSymbols": [],
+          "forceLayout": true,
+          "defaultLinkLength": 300,
+          "options": []
+        },
+        "diagramViews": [],
+        "decorativeSymbols": [],
+        "nestedCollectionsLayout": "horizontal",
+        "options": [],
+        "relationshipUpdateDisabled": false
+      },
+      "collectionLevel": {},
+      "changed": false
+    },
+    "dtDiagram": {
+      "collapsedNodes": [],
+      "shouldDistributeCollections": false
+    }
+  }
+}
